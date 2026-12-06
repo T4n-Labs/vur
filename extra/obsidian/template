@@ -2,10 +2,10 @@
 pkgname=obsidian
 version=1.15.1
 revision=1
-archs="x86_64"
+archs="x86_64 aarch64"
 short_desc="Private and flexible writing app that adapts to the way you think"
-maintainer="Naz <ndpm13@ch-naseem.com>"
-distrubutor="gh0st4n <darskevoid@gmail.com>"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="custom:Proprietary"
 homepage="https://obsidian.md/"
 changelog="https://obsidian.md/changelog/"
