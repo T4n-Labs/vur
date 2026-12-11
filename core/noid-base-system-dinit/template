@@ -5,7 +5,7 @@ revision=2
 metapackage=yes
 short_desc="Noid Linux base system meta package - Dinit"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="Public Domain"
 homepage="https://git.ch-naseem.com/noid-linux"
 conflicts="base-system>=0 noid-dinit-base-system>=0 noid-base-system>=0"

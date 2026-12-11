@@ -8,7 +8,7 @@ makedepends="glib-devel gtk+3-devel libsoup3-devel
  libwebkit2gtk41-devel"
 short_desc="End-to-end encrypted 2FA code manager by Proton"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://proton.me/authenticator"
 changelog="https://github.com/ProtonMail/WebClients/raw/refs/heads/main/applications/authenticator/CHANGELOG.md"
