@@ -1,8 +1,8 @@
 # Template file for 'metasploit'
 pkgname=metasploit
-version=6.5.8
-revision=3
-archs="x86_64 aarch64"
+version=6.5.14
+revision=1
+archs="x86_64"
 wrksrc="metasploit-framework-${version}"
 hostmakedepends="ruby ruby-devel pkg-config"
 makedepends="ruby-devel postgresql-libs-devel libpcap-devel sqlite-devel libxml2-devel
@@ -14,8 +14,7 @@ distributor="gh0st4n <darskevoid@gmail.com>"
 license="BSD-3-Clause"
 homepage="https://www.metasploit.com"
 distfiles="https://github.com/rapid7/metasploit-framework/archive/refs/tags/${version}.tar.gz"
-checksum=c590012173e96580deb37adb39cd96ec8c72199a10d4ed1c3d7ba1210d48568c
-nocross=yes
+checksum=a9b0f4dc402b69b823e4a5f81eb3daf27739ce04fd941933ad718429d09e3356
 
 # === FIX XBPS HOOKS ===
 nostrip=yes
