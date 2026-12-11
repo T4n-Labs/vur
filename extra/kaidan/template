@@ -15,7 +15,7 @@ depends="kirigami-addons kquickimageeditor qt6-location
  gst-plugins-good1-qml6 qt6-plugin-sqlite"
 short_desc="Modern chat app for every device"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://www.kaidan.im/"
 changelog="https://invent.kde.org/network/kaidan/-/raw/master/NEWS.md/"

@@ -23,7 +23,7 @@ depends="alsa-lib curl fontconfig glib libxcb libX11
  libxkbcommon libxkbcommon-x11 sqlite vulkan-loader wayland zlib zstd
  nodejs openbsd-netcat"
 short_desc="High-performance, multiplayer code editor"
-maintainer="Gh0sT4n <darskevoid@gmail.com>"
+maintainer="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later, AGPL-3.0-or-later, Apache-2.0"
 homepage="https://zed.dev"
 changelog="https://github.com/zed-industries/zed/releases"
