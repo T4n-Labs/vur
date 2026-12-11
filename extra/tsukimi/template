@@ -10,7 +10,7 @@ makedepends="openssl-devel dbus-devel glib-devel gtk4-devel
  libadwaita-devel mpv-devel glycin-devel"
 short_desc="Simple third-party Jellyfin client for Linux"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/tsukinaha/tsukimi"
 changelog="https://github.com/tsukinaha/tsukimi/releases"

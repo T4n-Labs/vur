@@ -9,7 +9,7 @@ depends="python3-requests python3-bcrypt python3-gnupg python3-openssl
  python3-aiohttp"
 short_desc="Component contains core logic used by the other Proton components"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/ProtonVPN/python-proton-core"
 distfiles="https://github.com/ProtonVPN/python-proton-core/archive/refs/tags/v${version}.tar.gz"

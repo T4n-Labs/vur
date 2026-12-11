@@ -4,8 +4,8 @@ version=0.17.0
 revision=1
 archs="x86_64* aarch64* i686 armv7l*"
 short_desc="Programming language designed for robustness, optimality, and clarity"
-maintainer="Gh0sT4n <darskevoid@gmail.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="MIT"
 homepage="https://ziglang.org"
 

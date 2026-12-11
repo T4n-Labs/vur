@@ -15,7 +15,7 @@ makedepends="wxWidgets-devel alsa-lib-devel expat-devel libflac-devel
  sord-devel"
 short_desc="Easy-to-use multi-track audio editor and recorder, forked from Audacity"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-2.0-or-later, CC-BY-3.0"
 homepage="https://tenacityaudio.org/"
 _base_url="https://codeberg.org/tenacityteam"

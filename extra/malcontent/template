@@ -12,7 +12,7 @@ makedepends="accountsservice-devel elogind-devel glib-devel gtk4-devel
  pam-devel libgsystemservice-devel libglib-testing-devel"
 short_desc="Parental controls library"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://gitlab.freedesktop.org/pwithnall/malcontent"
 changelog="https://gitlab.freedesktop.org/pwithnall/malcontent/-/raw/main/NEWS"

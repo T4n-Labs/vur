@@ -12,7 +12,7 @@ depends="python3-proton-core python3-distro python3-sentry
  python3-gobject python3-cairo python3-Jinja2 python3-dbus-fast"
 short_desc="Acts as a facade to the other Proton VPN components"
 maintainer="Naz <ndpm13@ch-naseem.com>"
-distributor="Gh0sT4n <darskevoid@gmail.com>"
+distributor="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/ProtonVPN/python-proton-vpn-api-core"
 distfiles="https://github.com/ProtonVPN/python-proton-vpn-api-core/archive/refs/tags/v${version}.tar.gz \
