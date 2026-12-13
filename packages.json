@@ -1425,7 +1425,7 @@
     "distributor": "gh0st4n <darskevoid@gmail.com>",
     "hostmakedepends": [],
     "makedepends": [],
-    "depends": []
+    "depends": ["libxkbcommon"]
   },
   {
     "name": "onlyoffice",
