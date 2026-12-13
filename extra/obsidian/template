@@ -12,6 +12,8 @@ changelog="https://obsidian.md/changelog/"
 distfiles="https://github.com/obsidianmd/obsidian-releases/releases/download/v${version}/obsidian-${version}.tar.gz"
 checksum=09074f0635ecf366307d808d0fec06c01a87a0bcc66da6d34126ceece0eb8519
 noshlibprovides=yes
+allow_unknown_shlibs=1
+depends="libxkbcommon"
 nostrip=yes
 
 do_install() {
