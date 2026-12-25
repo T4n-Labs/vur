@@ -69,6 +69,8 @@
 ,
   {"name":"bazaar","category":"extra","path":"extra/bazaar"}
 ,
+  {"name":"bedrock-on-linux","category":"extra","path":"extra/bedrock-on-linux"}
+,
   {"name":"beeper","category":"extra","path":"extra/beeper"}
 ,
   {"name":"biome","category":"extra","path":"extra/biome"}

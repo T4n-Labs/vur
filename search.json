@@ -69,6 +69,8 @@
 ,
   {"name":"bazaar","desc":"FlatHub-first app store for GNOME","path":"extra/bazaar"}
 ,
+  {"name":"bedrock-on-linux","desc":"Launcher to run Minecraft Bedrock for Windows on Linux","path":"extra/bedrock-on-linux"}
+,
   {"name":"beeper","desc":"Universal chat app","path":"extra/beeper"}
 ,
   {"name":"biome","desc":"Toolchain for web projects","path":"extra/biome"}

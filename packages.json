@@ -490,6 +490,20 @@
     "depends": ["glycin-loaders"]
   },
   {
+    "name": "bedrock-on-linux",
+    "category": "extra",
+    "path": "extra/bedrock-on-linux",
+    "version": "3.0.4",
+    "archs": ["x86_64"],
+    "description": "Launcher to run Minecraft Bedrock for Windows on Linux",
+    "homepage": "https://github.com/Wyze3306/BedrockOnLinux",
+    "maintainer": "gh0st4n <darskevoid@gmail.com>",
+    "distributor": "",
+    "hostmakedepends": ["python3-setuptools","python3-wheel"],
+    "makedepends": [],
+    "depends": ["python3-pyside6","python3-pyside6-gui","python3-pyside6-widgets","python3-cryptography","python3-xlib","xdg-utils"]
+  },
+  {
     "name": "beeper",
     "category": "extra",
     "path": "extra/beeper",
