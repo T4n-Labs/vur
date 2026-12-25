@@ -1,0 +1,38 @@
+
+# Template file for 'bedrock-on-linux'
+pkgname=bedrock-on-linux
+version=3.0.4
+revision=1
+
+# Game, engine and bundled Windows helpers are x86_64 + glibc only
+archs="x86_64"
+
+build_style=python3-pep517
+hostmakedepends="python3-setuptools python3-wheel"
+
+# PySide6 is split into multiple subpackages in Void Linux
+# QtGui and QtWidgets are required by the launcher GUI
+depends="
+ python3-pyside6
+ python3-pyside6-gui
+ python3-pyside6-widgets
+ python3-cryptography
+ python3-xlib
+ xdg-utils
+"
+
+short_desc="Launcher to run Minecraft Bedrock for Windows on Linux"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+license="MIT"
+homepage="https://github.com/Wyze3306/BedrockOnLinux"
+changelog="https://raw.githubusercontent.com/Wyze3306/BedrockOnLinux/main/CHANGELOG.md"
+
+distfiles="https://github.com/Wyze3306/BedrockOnLinux/archive/refs/tags/v${version}.tar.gz"
+checksum=560afcd4ff23879a37c3c01fdf6087fbf5584233649c75efe51017f417abe861
+
+# Upstream tests need extra tooling and are not wired up here
+make_check=no
+
+post_install() {
+    vlicense LICENSE
+}
