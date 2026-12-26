@@ -177,6 +177,10 @@
 ,
   {"name":"malcontent-devel","category":"extra","path":"extra/malcontent-devel"}
 ,
+  {"name":"mcpelauncher","category":"extra","path":"extra/mcpelauncher"}
+,
+  {"name":"mcpelauncher-ui","category":"extra","path":"extra/mcpelauncher-ui"}
+,
   {"name":"megasync","category":"extra","path":"extra/megasync"}
 ,
   {"name":"metasploit","category":"extra","path":"extra/metasploit"}

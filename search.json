@@ -177,6 +177,10 @@
 ,
   {"name":"malcontent-devel","desc":"Parental controls library","path":"extra/malcontent-devel"}
 ,
+  {"name":"mcpelauncher","desc":"Unofficial Minecraft Bedrock launcher, game client","path":"extra/mcpelauncher"}
+,
+  {"name":"mcpelauncher-ui","desc":"Qt launcher UI to download and manage Minecraft Bedrock versions","path":"extra/mcpelauncher-ui"}
+,
   {"name":"megasync","desc":"Easy automated syncing between your computers and your MEGA Cloud Drive","path":"extra/megasync"}
 ,
   {"name":"metasploit","desc":"Penetration testing framework for developing and using exploit code","path":"extra/metasploit"}

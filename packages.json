@@ -1246,6 +1246,34 @@
     "depends": []
   },
   {
+    "name": "mcpelauncher",
+    "category": "extra",
+    "path": "extra/mcpelauncher",
+    "version": "1.8.9",
+    "archs": ["x86_64"],
+    "description": "Unofficial Minecraft Bedrock launcher, game client",
+    "homepage": "https://github.com/minecraft-linux/mcpelauncher-manifest",
+    "maintainer": "gh0st4n <darskevoid@gmail.com>",
+    "distributor": "",
+    "hostmakedepends": ["clang","pkg-config","qt6-base","qt6-declarative-host-tools","qt6-tools"],
+    "makedepends": ["SDL3-devel","alsa-lib-devel","eudev-libudev-devel","libX11-devel","libXi-devel","libXtst-devel","libcurl-devel","libevdev-devel","libpng-devel","libglvnd-devel","MesaLib-devel","openssl-devel","pulseaudio-devel","zlib-devel","qt6-base-devel","qt6-declarative-devel","qt6-tools-devel","qt6-webengine-devel"],
+    "depends": ["qt6-declarative"]
+  },
+  {
+    "name": "mcpelauncher-ui",
+    "category": "extra",
+    "path": "extra/mcpelauncher-ui",
+    "version": "1.8.9",
+    "archs": ["x86_64"],
+    "description": "Qt launcher UI to download and manage Minecraft Bedrock versions",
+    "homepage": "https://github.com/minecraft-linux/mcpelauncher-ui-manifest",
+    "maintainer": "gh0st4n <darskevoid@gmail.com>",
+    "distributor": "",
+    "hostmakedepends": ["clang","pkg-config","protobuf","qt6-base","qt6-declarative-host-tools","qt6-tools"],
+    "makedepends": ["abseil-cpp-devel","libcurl-devel","libzip-devel","openssl-devel","protobuf-devel","zlib-devel","qt6-base-devel","qt6-declarative-devel","qt6-svg-devel","qt6-tools-devel","qt6-webengine-devel"],
+    "depends": ["mcpelauncher","qt6-declarative","qt6-svg"]
+  },
+  {
     "name": "megasync",
     "category": "extra",
     "path": "extra/megasync",
