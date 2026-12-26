@@ -1,0 +1,148 @@
+# Template file for 'mcpelauncher'
+pkgname=mcpelauncher
+version=1.8.9
+revision=1
+archs="x86_64"
+build_style=cmake
+configure_args="-DCMAKE_BUILD_TYPE=Release
+ -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+ -DBUILD_UI=ON -DBUILD_WEBVIEW=ON -DENABLE_QT_ERROR_UI=ON
+ -DBUILD_TESTING=OFF -DJNI_USE_JNIVM=ON
+ -DENABLE_DEV_PATHS=OFF -DUSE_OWN_CURL=OFF -DUSE_GAMECONTROLLERDB=OFF
+ -DFETCHCONTENT_FULLY_DISCONNECTED=ON"
+hostmakedepends="clang pkg-config qt6-base qt6-declarative-host-tools
+ qt6-tools"
+makedepends="SDL3-devel alsa-lib-devel eudev-libudev-devel libX11-devel
+ libXi-devel libXtst-devel libcurl-devel libevdev-devel libpng-devel
+ libglvnd-devel MesaLib-devel openssl-devel pulseaudio-devel zlib-devel qt6-base-devel qt6-declarative-devel
+ qt6-tools-devel qt6-webengine-devel"
+depends="qt6-declarative"
+short_desc="Unofficial Minecraft Bedrock (Android) launcher, game client"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+license="GPL-3.0-only"
+homepage="https://github.com/minecraft-linux/mcpelauncher-manifest"
+distfiles="
+ https://github.com/minecraft-linux/mcpelauncher-manifest/archive/refs/tags/v1.8.9-qt6.tar.gz>mcpelauncher-manifest.tar.gz
+ https://github.com/minecraft-linux/logger/archive/6cd91de7228bb41f29efa6b0da0ec60ccb56397a.tar.gz>logger-6cd91de7228b.tar.gz
+ https://github.com/minecraft-linux/base64/archive/683817e87a60c4befaef99f3d29589d3e17fc0e2.tar.gz>base64-683817e87a60.tar.gz
+ https://github.com/minecraft-linux/file-util/archive/47193f42d10f0bb4bfcab021f305acb6f76192a0.tar.gz>file-util-47193f42d10f.tar.gz
+ https://github.com/minecraft-linux/properties-parser/archive/5210d2e139de53fb16146e35e785c92824006a27.tar.gz>properties-parser-5210d2e139de.tar.gz
+ https://github.com/MCMrARM/simple-ipc/archive/e71fdbdb8650454f04f798f35c8e33a9e1a18a6a.tar.gz>simple-ipc-e71fdbdb8650.tar.gz
+ https://github.com/minecraft-linux/daemon-utils/archive/5b1f1bba4b360bba660070f6787af9b67985fae0.tar.gz>daemon-utils-5b1f1bba4b36.tar.gz
+ https://github.com/minecraft-linux/msa-daemon-client/archive/ceb3857508d847cafe77283231634e4ea3c52713.tar.gz>msa-daemon-client-ceb3857508d8.tar.gz
+ https://github.com/minecraft-linux/eglut/archive/c786200d744d02156ce02f70384784c942bc68bc.tar.gz>eglut-c786200d744d.tar.gz
+ https://github.com/MCMrARM/linux-gamepad/archive/68d75a74f80a93ec4ff7a96eea0909df28d45330.tar.gz>linux-gamepad-68d75a74f80a.tar.gz
+ https://github.com/minecraft-linux/game-window/archive/d073c2aace1521ae32d239ca4fc26b97e4b4a27e.tar.gz>game-window-d073c2aace15.tar.gz
+ https://github.com/minecraft-linux/file-picker/archive/32da109b9e65331ed8931f40642b3fc6af9f7de5.tar.gz>file-picker-32da109b9e65.tar.gz
+ https://github.com/minecraft-linux/cll-telemetry/archive/3f991cb324c80b1f80359058771becacf39835da.tar.gz>cll-telemetry-3f991cb324c8.tar.gz
+ https://github.com/minecraft-linux/minecraft-imported-symbols/archive/05e670dd609195a9bb3f150aaf1a065b84787316.tar.gz>minecraft-imported-symbols-05e670dd6091.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-common/archive/d25a7e9e97a158c9bdec63947dd65b33d40dcedb.tar.gz>mcpelauncher-common-d25a7e9e97a1.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-core/archive/4fc11a6b3df9a46544116b32e9848e940b8f0631.tar.gz>mcpelauncher-core-4fc11a6b3df9.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-client/archive/c96e2b86970b576551355f0eb7c93463763c3d47.tar.gz>mcpelauncher-client-c96e2b86970b.tar.gz
+ https://github.com/minecraft-linux/arg-parser/archive/ba9f5e2e42fd2070fd7cfe7c10386ffdb544d208.tar.gz>arg-parser-ba9f5e2e42fd.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-linux-bin/archive/4eddeb017e0f5e374a29955ad9ccd9e0296f75dc.tar.gz>mcpelauncher-linux-bin-4eddeb017e0f.tar.gz
+ https://github.com/minecraft-linux/android-support-headers/archive/6c4fe11f8a4adaa0260a62cd6d5ed80f603f2933.tar.gz>android-support-headers-6c4fe11f8a4a.tar.gz
+ https://github.com/minecraft-linux/libc-shim/archive/72cb73d04def8b030ca5ca11f7916a6bc14a7286.tar.gz>libc-shim-72cb73d04def.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-linker/archive/d454eef1d9843ee6b6c3aca3c7dce88e24e8e91e.tar.gz>mcpelauncher-linker-d454eef1d984.tar.gz
+ https://github.com/minecraft-linux/android_bionic/archive/081b55b1f45745b1e6f93c49b3831107542a426d.tar.gz>mcpelauncher-linker-bionic-081b55b1f457.tar.gz
+ https://github.com/minecraft-linux/android_core/archive/0235714fbf5593df145e8f991f82c5926c2df2df.tar.gz>mcpelauncher-linker-core-0235714fbf55.tar.gz
+ https://github.com/ChristopherHX/libjnivm/archive/f24b98c198fcc5c59a68d1efadd3f5791eb01c2e.tar.gz>libjnivm-f24b98c198fc.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-errorwindow/archive/dd34ad134f0f2954ebaa8a5d82b97300f9e4f28e.tar.gz>mcpelauncher-errorwindow-dd34ad134f0f.tar.gz
+ https://github.com/ocornut/imgui/archive/a0bfbe4d8f6ddf7f678e6aeac7b1253fe2fc9cda.tar.gz>imgui-a0bfbe4d8f6d.tar.gz
+ https://github.com/MCMrARM/axml-parser/archive/e5d26109797c69d66260097b315446e774bc3639.tar.gz>axml-parser-e5d26109797c.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-apkinfo/archive/b2f3760545450783771288144b56b3a2455b66e2.tar.gz>mcpelauncher-apkinfo-b2f376054545.tar.gz
+ https://github.com/nlohmann/json/releases/download/v3.7.3/include.zip>nlohmann-json-3.7.3.zip
+ https://github.com/minecraft-linux/mcpelauncher-webview/archive/2241325232e96d17c9c8b5ac507b4ce7475d91f4.tar.gz>mcpelauncher-webview-2241325232e9.tar.gz"
+checksum="
+ 86b9c9947dbdfd0326728714e4e80f04bcdf1752584737178272692b103c4205
+ d4f4ed8c7cab3038e3a6767166a81e1dc056f4205f88a0cd900d8b3ddaf34318
+ cca96b1c215cefda25e27e4a40d05b0a10cf5b8cf44f21b25eb287cd5e8076b1
+ e3032021de581d0b8016d15f0b62c9fbe4d27a5e054fc155377df34108f318b4
+ 90166b8083671c5716d832a0ca96d91685c2c96da8ed5b79344adcb9fd1e3116
+ 4e2b81948f74668a90022dc9f0226e91528a228db04860e6d7e854857d2e436a
+ 44bfac0bb408e1ed45f8d4374ff3b02d4cfeeb9886e835419118e648ac0279d3
+ 058edd49e17721cd5e7aebc19189d3840e8979f616a9f354b989ff100c10fda6
+ a55a78d96d7862612b4e59c5f6784055a9cd4299d9a226571ac2bdcbca1bf3e0
+ 81d88d63c8812f6bd3a8c75abd134e195ca48a24e4926c17b31b30e52164659f
+ 93169655577982b7a4b110cc75f8ca5bf2c73b3172a8963c724d97eda01e82b2
+ 57b6770846d8fb2992d662e3cb9e917a412b6698ec9c784f149b1c3e0f0d0601
+ 4e3b82ebad947e0dc197d4040a544fb2c6c6ded8163f01dab5feb2ba61fe07c9
+ db0b1e06486c836c76f6c73cb57091ef45204af955a7cef3a864474309bab171
+ 1ef90f4ccb90a584146ebae5f44771421a5f32ba83965e844b05e721ebea1e8f
+ d6f24f1ac1d5610b39036b717fd26c005e5eeac06c9abfa45d34e39d20c650aa
+ 641d88b541b37a8d9a70ee6d5a196704e3abd0b241ea5853381bea5f61f52666
+ c36322f178e3a4660a7934e3aa1d7ee2fea9ebb84c52e853e425fedc193830d4
+ 99f3c8d52c8b1747d1a35830ddf5ed168ba018cbac79708b389eb49b6825fa64
+ 9427dbb628699219b3fbe0bc191f7203bacc47f523e1777c7ebb1917eeb5aaca
+ 5b478617c63523b2b1caa011f6cbf60a30d25810c44b827e3c50f1c2d8998ec5
+ 6fbde30a433c6f81adbd2516567b72fe9c3c81cd2e92c71a6408d229281bb1b8
+ 2dd03159f7b77f955485221d590dfbddeaace372c7e44e1b436e85dd479c3738
+ ad43690a4649e63dc27a7b7b03a434a7690c896ae1e6651a29717864c5fda1ea
+ 9998e7c7261bc78c4da33951bec283125a2d2c524975e0a56adf288ef675f95a
+ 9053b228512b3f06038b5359c9786f83c275183682b7d1490780e5469f8ff8ce
+ 03a6dca9f449b39cd90489fa2e5606426a25884cc9b8b8673b1fe25dad1b718e
+ dfdb9acc0bf8b40e4dab6698d6a364c2fcc2d58bab7984c9e3b83f82aaa99f41
+ 6123ed59c9253c41236e5cc17a404d4acabee18ad6b5d030a0ccdd9cc58a9315
+ 87b5884741427220d3a33df1363ae0e8b898099fbc59f1c451113f6732891014
+ 25e74f9dba0890a9be1230fa850a8018b0439dd817aef903ea4fe32671dff81f"
+nocross=yes
+# Bundled Android library: not a host binary, leave it untouched
+nostrip_files="libsqliteX.so"
+skiprdeps="/usr/share/mcpelauncher/lib/x86_64/libsqliteX.so"
+# The client loads it from this path, so allow the ELF in /usr/share
+ignore_elf_files="/usr/share/mcpelauncher/lib/x86_64/libsqliteX.so"
+
+_put() {
+	rm -rf "$2"
+	mkdir -p "$(dirname "$2")"
+	mv "$1" "$2"
+}
+
+post_extract() {
+	# GitHub tarballs have no submodules; rebuild the tree by hand.
+	mv mcpelauncher-manifest-1.8.9-qt6/* .
+	rmdir mcpelauncher-manifest-1.8.9-qt6 2>/dev/null || rm -rf mcpelauncher-manifest-1.8.9-qt6
+	_put logger-6cd91de7228bb41f29efa6b0da0ec60ccb56397a logger
+	_put base64-683817e87a60c4befaef99f3d29589d3e17fc0e2 base64
+	_put file-util-47193f42d10f0bb4bfcab021f305acb6f76192a0 file-util
+	_put properties-parser-5210d2e139de53fb16146e35e785c92824006a27 properties-parser
+	_put simple-ipc-e71fdbdb8650454f04f798f35c8e33a9e1a18a6a simple-ipc
+	_put daemon-utils-5b1f1bba4b360bba660070f6787af9b67985fae0 daemon-utils
+	_put msa-daemon-client-ceb3857508d847cafe77283231634e4ea3c52713 msa-daemon-client
+	_put eglut-c786200d744d02156ce02f70384784c942bc68bc eglut
+	_put linux-gamepad-68d75a74f80a93ec4ff7a96eea0909df28d45330 linux-gamepad
+	_put game-window-d073c2aace1521ae32d239ca4fc26b97e4b4a27e game-window
+	_put file-picker-32da109b9e65331ed8931f40642b3fc6af9f7de5 file-picker
+	_put cll-telemetry-3f991cb324c80b1f80359058771becacf39835da cll-telemetry
+	_put minecraft-imported-symbols-05e670dd609195a9bb3f150aaf1a065b84787316 minecraft-imported-symbols
+	_put mcpelauncher-common-d25a7e9e97a158c9bdec63947dd65b33d40dcedb mcpelauncher-common
+	_put mcpelauncher-core-4fc11a6b3df9a46544116b32e9848e940b8f0631 mcpelauncher-core
+	_put mcpelauncher-client-c96e2b86970b576551355f0eb7c93463763c3d47 mcpelauncher-client
+	_put arg-parser-ba9f5e2e42fd2070fd7cfe7c10386ffdb544d208 arg-parser
+	_put mcpelauncher-linux-bin-4eddeb017e0f5e374a29955ad9ccd9e0296f75dc mcpelauncher-linux-bin
+	_put android-support-headers-6c4fe11f8a4adaa0260a62cd6d5ed80f603f2933 android-support-headers
+	_put libc-shim-72cb73d04def8b030ca5ca11f7916a6bc14a7286 libc-shim
+	_put mcpelauncher-linker-d454eef1d9843ee6b6c3aca3c7dce88e24e8e91e mcpelauncher-linker
+	_put android_bionic-081b55b1f45745b1e6f93c49b3831107542a426d mcpelauncher-linker/bionic
+	_put android_core-0235714fbf5593df145e8f991f82c5926c2df2df mcpelauncher-linker/core
+	_put libjnivm-f24b98c198fcc5c59a68d1efadd3f5791eb01c2e libjnivm
+	_put mcpelauncher-errorwindow-dd34ad134f0f2954ebaa8a5d82b97300f9e4f28e mcpelauncher-errorwindow
+	_put imgui-a0bfbe4d8f6ddf7f678e6aeac7b1253fe2fc9cda imgui
+	_put axml-parser-e5d26109797c69d66260097b315446e774bc3639 axml-parser
+	_put mcpelauncher-apkinfo-b2f3760545450783771288144b56b3a2455b66e2 mcpelauncher-apkinfo
+	_put mcpelauncher-webview-2241325232e96d17c9c8b5ac507b4ce7475d91f4 mcpelauncher-webview
+	_put include _json/include
+}
+
+pre_configure() {
+	# wrksrc is only reliable inside functions, not at template top level
+	configure_args+=" -DFETCHCONTENT_SOURCE_DIR_NLOHMANN_JSON_EXT=${wrksrc}/_json"
+	# Upstream builds with clang; xbps-src defaults to gcc
+	export CC=clang CXX=clang++
+}
+
+post_install() {
+	# Only the x86_64 game libraries are usable on this arch
+	rm -rf ${DESTDIR}/usr/share/mcpelauncher/lib/{armeabi-v7a,arm64-v8a,x86}
+	vlicense LICENSE
+}
