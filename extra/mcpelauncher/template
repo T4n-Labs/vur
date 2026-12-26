@@ -6,16 +6,19 @@ archs="x86_64"
 build_style=cmake
 configure_args="-DCMAKE_BUILD_TYPE=Release
  -DCMAKE_POLICY_VERSION_MINIMUM=3.5
- -DBUILD_UI=OFF -DBUILD_WEBVIEW=OFF -DENABLE_QT_ERROR_UI=OFF
+ -DBUILD_UI=ON -DBUILD_WEBVIEW=ON -DENABLE_QT_ERROR_UI=ON
  -DBUILD_TESTING=OFF -DJNI_USE_JNIVM=ON
  -DENABLE_DEV_PATHS=OFF -DUSE_OWN_CURL=OFF -DUSE_GAMECONTROLLERDB=OFF
  -DFETCHCONTENT_FULLY_DISCONNECTED=ON"
-hostmakedepends="clang pkg-config"
+hostmakedepends="clang pkg-config qt6-base qt6-declarative-host-tools
+ qt6-tools"
 makedepends="SDL3-devel alsa-lib-devel eudev-libudev-devel libX11-devel
  libXi-devel libXtst-devel libcurl-devel libevdev-devel libpng-devel
- libglvnd-devel MesaLib-devel openssl-devel pulseaudio-devel zlib-devel"
+ libglvnd-devel MesaLib-devel openssl-devel pulseaudio-devel zlib-devel qt6-base-devel qt6-declarative-devel
+ qt6-tools-devel qt6-webengine-devel"
+depends="qt6-declarative"
 short_desc="Unofficial Minecraft Bedrock (Android) launcher, game client"
-maintainer="gh0st4n <GANTI_EMAIL>"
+maintainer="gh0st4n <darskevoid@gmail.com>"
 license="GPL-3.0-only"
 homepage="https://github.com/minecraft-linux/mcpelauncher-manifest"
 distfiles="
@@ -48,7 +51,8 @@ distfiles="
  https://github.com/ocornut/imgui/archive/a0bfbe4d8f6ddf7f678e6aeac7b1253fe2fc9cda.tar.gz>imgui-a0bfbe4d8f6d.tar.gz
  https://github.com/MCMrARM/axml-parser/archive/e5d26109797c69d66260097b315446e774bc3639.tar.gz>axml-parser-e5d26109797c.tar.gz
  https://github.com/minecraft-linux/mcpelauncher-apkinfo/archive/b2f3760545450783771288144b56b3a2455b66e2.tar.gz>mcpelauncher-apkinfo-b2f376054545.tar.gz
- https://github.com/nlohmann/json/releases/download/v3.7.3/include.zip>nlohmann-json-3.7.3.zip"
+ https://github.com/nlohmann/json/releases/download/v3.7.3/include.zip>nlohmann-json-3.7.3.zip
+ https://github.com/minecraft-linux/mcpelauncher-webview/archive/2241325232e96d17c9c8b5ac507b4ce7475d91f4.tar.gz>mcpelauncher-webview-2241325232e9.tar.gz"
 checksum="
  86b9c9947dbdfd0326728714e4e80f04bcdf1752584737178272692b103c4205
  d4f4ed8c7cab3038e3a6767166a81e1dc056f4205f88a0cd900d8b3ddaf34318
@@ -79,7 +83,8 @@ checksum="
  03a6dca9f449b39cd90489fa2e5606426a25884cc9b8b8673b1fe25dad1b718e
  dfdb9acc0bf8b40e4dab6698d6a364c2fcc2d58bab7984c9e3b83f82aaa99f41
  6123ed59c9253c41236e5cc17a404d4acabee18ad6b5d030a0ccdd9cc58a9315
- 87b5884741427220d3a33df1363ae0e8b898099fbc59f1c451113f6732891014"
+ 87b5884741427220d3a33df1363ae0e8b898099fbc59f1c451113f6732891014
+ 25e74f9dba0890a9be1230fa850a8018b0439dd817aef903ea4fe32671dff81f"
 nocross=yes
 # Bundled Android library: not a host binary, leave it untouched
 nostrip_files="libsqliteX.so"
@@ -125,6 +130,7 @@ post_extract() {
 	_put imgui-a0bfbe4d8f6ddf7f678e6aeac7b1253fe2fc9cda imgui
 	_put axml-parser-e5d26109797c69d66260097b315446e774bc3639 axml-parser
 	_put mcpelauncher-apkinfo-b2f3760545450783771288144b56b3a2455b66e2 mcpelauncher-apkinfo
+	_put mcpelauncher-webview-2241325232e96d17c9c8b5ac507b4ce7475d91f4 mcpelauncher-webview
 	_put include _json/include
 }
 

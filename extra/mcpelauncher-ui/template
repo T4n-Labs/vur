@@ -1,0 +1,64 @@
+# Template file for 'mcpelauncher-ui'
+pkgname=mcpelauncher-ui
+version=1.8.9
+revision=1
+archs="x86_64"
+build_style=cmake
+configure_args="-DLAUNCHER_ENABLE_GLFW=OFF -DLAUNCHER_VERSION_NAME=1.8.9"
+hostmakedepends="clang pkg-config protobuf qt6-base qt6-declarative-host-tools
+ qt6-tools"
+makedepends="abseil-cpp-devel libcurl-devel libzip-devel openssl-devel
+ protobuf-devel zlib-devel qt6-base-devel qt6-declarative-devel qt6-svg-devel
+ qt6-tools-devel qt6-webengine-devel"
+depends="mcpelauncher qt6-declarative qt6-svg"
+short_desc="Qt launcher UI to download and manage Minecraft Bedrock versions"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+license="GPL-3.0-only"
+homepage="https://github.com/minecraft-linux/mcpelauncher-ui-manifest"
+distfiles="
+ https://github.com/minecraft-linux/mcpelauncher-ui-manifest/archive/refs/tags/v1.8.9-qt6.tar.gz>ui-manifest-1.8.9.tar.gz
+ https://github.com/minecraft-linux/file-util/archive/47193f42d10f0bb4bfcab021f305acb6f76192a0.tar.gz>ui-file-util-47193f42d10f.tar.gz
+ https://github.com/MCMrARM/axml-parser/archive/e5d26109797c69d66260097b315446e774bc3639.tar.gz>ui-axml-parser-e5d26109797c.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-apkinfo/archive/b2f3760545450783771288144b56b3a2455b66e2.tar.gz>ui-mcpelauncher-apkinfo-b2f376054545.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-extract/archive/365c00ffafd3ef798ec3d775e318c9cefddcf1a6.tar.gz>ui-mcpelauncher-extract-365c00ffafd3.tar.gz
+ https://github.com/minecraft-linux/Google-Play-API/archive/873b957403ec9c8aa4c45a277c985a68ff1176bf.tar.gz>ui-google-play-api-873b957403ec.tar.gz
+ https://github.com/minecraft-linux/playdl-signin-ui-qt/archive/1f080c927c070b67fc03a258186591f29bf8eb87.tar.gz>ui-playdl-signin-ui-qt-1f080c927c07.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-ui-qt/archive/b7c55fe9ffaf293f26e2e4604437f1cfa0fd5dc3.tar.gz>ui-mcpelauncher-ui-qt-b7c55fe9ffaf.tar.gz
+ https://github.com/minecraft-linux/mcpelauncher-common/archive/277c84a3e238043b0b63732ce9108fab60ce58c9.tar.gz>ui-mcpelauncher-common-277c84a3e238.tar.gz
+ https://github.com/minecraft-linux/x-signin-ui-qt/archive/2f87744ae45d1e4f9dc7978e7bd6a5566d49117a.tar.gz>ui-x-signin-ui-qt-2f87744ae45d.tar.gz"
+checksum="
+ 5de60daed5baea0dbfda9cd929d04227f65f745b44f092f8dd9889c0510fa436
+ e3032021de581d0b8016d15f0b62c9fbe4d27a5e054fc155377df34108f318b4
+ dfdb9acc0bf8b40e4dab6698d6a364c2fcc2d58bab7984c9e3b83f82aaa99f41
+ 6123ed59c9253c41236e5cc17a404d4acabee18ad6b5d030a0ccdd9cc58a9315
+ b645a8ec456907cd4ed46b34dc5bdf0484259afabef7b202e83a6804b48f9fd0
+ 48545bb75c6b2c7bbdaee454dcd35ff4319c445b66c1beb6d86fd627a346cec5
+ fa49f75870f726e105cc34720d711b77009fdd0c8f73100a03a5ac7d6fb9b130
+ a15ddbd0912e0d5e16e65aa7d440b6b9c6c306de503050ce8159cc40ff1dd0bc
+ ca139913414c256f9d0b396a8b03d917082a96ebc6f5d58aa9e50e7fadbdce27
+ 90ab755f22342b7daa590020f050fc18cf675258b53735d6493c8b797cfee984"
+nocross=yes
+
+_put() {
+	rm -rf "$2"
+	mv "$1" "$2"
+}
+
+post_extract() {
+	# GitHub tarballs have no submodules; rebuild the tree by hand.
+	mv mcpelauncher-ui-manifest-1.8.9-qt6/* .
+	rm -rf mcpelauncher-ui-manifest-1.8.9-qt6
+	_put file-util-47193f42d10f0bb4bfcab021f305acb6f76192a0 file-util
+	_put axml-parser-e5d26109797c69d66260097b315446e774bc3639 axml-parser
+	_put mcpelauncher-apkinfo-b2f3760545450783771288144b56b3a2455b66e2 mcpelauncher-apkinfo
+	_put mcpelauncher-extract-365c00ffafd3ef798ec3d775e318c9cefddcf1a6 mcpelauncher-extract
+	_put Google-Play-API-873b957403ec9c8aa4c45a277c985a68ff1176bf google-play-api
+	_put playdl-signin-ui-qt-1f080c927c070b67fc03a258186591f29bf8eb87 playdl-signin-ui-qt
+	_put mcpelauncher-ui-qt-b7c55fe9ffaf293f26e2e4604437f1cfa0fd5dc3 mcpelauncher-ui-qt
+	_put mcpelauncher-common-277c84a3e238043b0b63732ce9108fab60ce58c9 mcpelauncher-common
+	_put x-signin-ui-qt-2f87744ae45d1e4f9dc7978e7bd6a5566d49117a x-signin-ui-qt
+}
+
+pre_configure() {
+	export CC=clang CXX=clang++
+}
