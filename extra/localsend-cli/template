@@ -1,0 +1,39 @@
+# Template file for 'localsend-cli'
+pkgname=localsend-cli
+version=1.19.1
+revision=1
+archs="x86_64 x86_64-musl aarch64 aarch64-musl"
+short_desc="Open source cross-platform alternative to AirDrop (CLI)"
+maintainer="gh0st4n <darskevoid@gmail.com>"
+license="Apache-2.0"
+homepage="https://localsend.org"
+nopie=yes
+nostrip=yes
+
+case "$XBPS_TARGET_MACHINE" in
+	x86_64)
+		_arch="linux-x86-64"
+		checksum="25c1c91cfb2f13cbe316441f087887174dad9891975d4005306af12461d590b2"
+		;;
+	x86_64-musl)
+		_arch="linux-x86-64-musl"
+		checksum="62a1d957737e3fbaad5dfdff9d8c527f09e05c1164a185cdaa61b8c2602ededa"
+		;;
+	aarch64)
+		_arch="linux-arm-64"
+		checksum="2f472d5da0fe2cf941503506e687d5e6dcd02bd315265506e925ac5a86a2ba65"
+		;;
+	aarch64-musl)
+		_arch="linux-arm-64-musl"
+		checksum="5f491756789930a2609ee57001dfc71947af565d8afdbb5582c05e62049257fb"
+		;;
+	*)
+		broken="$XBPS_TARGET_MACHINE"
+		;;
+esac
+
+distfiles="https://github.com/localsend/localsend/releases/download/v${version}/LocalSend-CLI-${version}-${_arch}.tar.gz"
+
+do_install() {
+	vbin localsend-cli
+}
