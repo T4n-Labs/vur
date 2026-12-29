@@ -1,0 +1,39 @@
+# Template file for 'localsend'
+pkgname=localsend
+version=1.19.1
+revision=1
+archs="aarch64 x86_64"
+short_desc="Open source cross-platform alternative to AirDrop"
+maintainer="gh0st4n <email@domain.com>"
+license="Apache-2.0"
+homepage="https://localsend.org"
+depends="gtk+3 libayatana-appindicator"
+nopie=yes
+nostrip=yes
+
+case "$XBPS_TARGET_MACHINE" in
+	aarch64)
+		_arch="linux-arm-64"
+		checksum="1a264c9a762c039803fbf422f57a93448cc4ebf0a58a69dda87e652de6bf34d0"
+		;;
+	x86_64)
+		_arch="linux-x86-64"
+		checksum="da61fe11af4ce680082206cd8b59dcad214a960dd2336956fea04a7145b8a28e"
+		;;
+	*)
+		broken="$XBPS_TARGET_MACHINE"
+		;;
+esac
+
+distfiles="https://github.com/localsend/localsend/releases/download/v${version}/LocalSend-${version}-${_arch}.tar.gz"
+
+do_install() {
+	vmkdir usr/lib/localsend
+	vcopy * usr/lib/localsend
+
+	vmkdir usr/bin
+	ln -s /usr/lib/localsend/localsend_app "${DESTDIR}/usr/bin/localsend"
+
+	vinstall "${FILESDIR}/localsend.desktop" 644 usr/share/applications
+	vinstall "${FILESDIR}/localsend.png" 644 usr/share/pixmaps
+}

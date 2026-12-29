@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=LocalSend
+Comment=An open source cross-platform alternative to AirDrop
+Exec=/usr/bin/localsend %U
+Icon=localsend
+Terminal=false
+Type=Application
+Categories=Utility;Network;FileTransfer;
+StartupWMClass=localsend_app
