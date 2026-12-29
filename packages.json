@@ -1176,6 +1176,20 @@
     "depends": []
   },
   {
+    "name": "localsend",
+    "category": "extra",
+    "path": "extra/localsend",
+    "version": "1.19.1",
+    "archs": ["aarch64", "x86_64"],
+    "description": "Open source cross-platform alternative to AirDrop",
+    "homepage": "https://localsend.org",
+    "maintainer": "gh0st4n <email@domain.com>",
+    "distributor": "",
+    "hostmakedepends": [],
+    "makedepends": [],
+    "depends": ["gtk+3","libayatana-appindicator"]
+  },
+  {
     "name": "localsend-cli",
     "category": "extra",
     "path": "extra/localsend-cli",

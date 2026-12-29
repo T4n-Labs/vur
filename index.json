@@ -167,6 +167,8 @@
 ,
   {"name":"linuxnauta-repo","category":"extra","path":"extra/linuxnauta-repo"}
 ,
+  {"name":"localsend","category":"extra","path":"extra/localsend"}
+,
   {"name":"localsend-cli","category":"extra","path":"extra/localsend-cli"}
 ,
   {"name":"lutgen-cli","category":"extra","path":"extra/lutgen-cli"}

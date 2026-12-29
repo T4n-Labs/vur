@@ -167,6 +167,8 @@
 ,
   {"name":"linuxnauta-repo","desc":"Binary repositories for Void Linux by jmboris","path":"extra/linuxnauta-repo"}
 ,
+  {"name":"localsend","desc":"Open source cross-platform alternative to AirDrop","path":"extra/localsend"}
+,
   {"name":"localsend-cli","desc":"Open source cross-platform alternative to AirDrop","path":"extra/localsend-cli"}
 ,
   {"name":"lutgen-cli","desc":"A blazingly fast interpolated LUT utility for arbitrary and popular color palettes.","path":"extra/lutgen-cli"}
