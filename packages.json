@@ -2005,15 +2005,15 @@
     "name": "zed",
     "category": "extra",
     "path": "extra/zed",
-    "version": "1.1.7",
+    "version": "1.33.0",
     "archs": ["aarch64", "x86_64"],
     "description": "High-performance, multiplayer code editor",
     "homepage": "https://zed.dev",
     "maintainer": "gh0st4n <darskevoid@gmail.com>",
-    "distributor": "",
-    "hostmakedepends": ["pkg-config","python3","python3-setuptools","clang","cmake","protobuf","gettext","which","git","cargo"],
-    "makedepends": ["alsa-lib-devel","fontconfig-devel","glib-devel","libxcb-devel","libxkbcommon-devel","libzstd-devel","openssl-devel","wayland-devel","vulkan-loader","sqlite-devel","zlib-devel","libX11-devel","Vulkan-Headers","Vulkan-ValidationLayers","protobuf-devel","dbus-devel","libpng-devel","elfutils-devel"],
-    "depends": ["alsa-lib","curl","fontconfig","glib","libxcb","libX11","libxkbcommon","libxkbcommon-x11","sqlite","vulkan-loader","wayland","zlib","zstd","nodejs","openbsd-netcat"]
+    "distributor": "gh0st4n <darskevoid@gmail.com>",
+    "hostmakedepends": ["curl","gettext-devel","jq","pkg-config"],
+    "makedepends": ["alsa-lib-devel","clang","cmake","elfutils-devel","fontconfig-devel","gcc","glib-devel","libX11-devel","libva-devel","libxcb-devel","libxkbcommon-devel","libzstd-devel","lld","openssl-devel","sqlite-devel","wayland-devel","vulkan-loader"],
+    "depends": ["alsa-lib","fontconfig","glib","libX11","libva","libxcb","libxkbcommon","libzstd","pipewire","sqlite","vulkan-loader","wayland","xdg-desktop-portal"]
   },
   {
     "name": "zen-browser",
