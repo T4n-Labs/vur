@@ -1176,6 +1176,20 @@
     "depends": []
   },
   {
+    "name": "localsend-cli",
+    "category": "extra",
+    "path": "extra/localsend-cli",
+    "version": "1.19.1",
+    "archs": ["aarch64", "aarch64-musl", "x86_64", "x86_64-musl"],
+    "description": "Open source cross-platform alternative to AirDrop",
+    "homepage": "https://localsend.org",
+    "maintainer": "gh0st4n <darskevoid@gmail.com>",
+    "distributor": "",
+    "hostmakedepends": [],
+    "makedepends": [],
+    "depends": []
+  },
+  {
     "name": "lutgen-cli",
     "category": "extra",
     "path": "extra/lutgen-cli",
