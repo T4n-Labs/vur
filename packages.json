@@ -448,6 +448,20 @@
     "depends": ["libbsd"]
   },
   {
+    "name": "artcraft-launcher",
+    "category": "extra",
+    "path": "extra/artcraft-launcher",
+    "version": "0.21.3",
+    "archs": ["aarch64", "x86_64"],
+    "description": "Launcher for Minecraft Java Edition",
+    "homepage": "https://github.com/storytold/craft-launcher",
+    "maintainer": "T4n Labs",
+    "distributor": "",
+    "hostmakedepends": [],
+    "makedepends": [],
+    "depends": []
+  },
+  {
     "name": "azahar",
     "category": "extra",
     "path": "extra/azahar",

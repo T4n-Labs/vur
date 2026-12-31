@@ -63,6 +63,8 @@
 ,
   {"name":"android-studio","category":"extra","path":"extra/android-studio"}
 ,
+  {"name":"artcraft-launcher","category":"extra","path":"extra/artcraft-launcher"}
+,
   {"name":"azahar","category":"extra","path":"extra/azahar"}
 ,
   {"name":"azaharplus","category":"extra","path":"extra/azaharplus"}

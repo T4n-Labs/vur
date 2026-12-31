@@ -63,6 +63,8 @@
 ,
   {"name":"android-studio","desc":"Official Android IDE","path":"extra/android-studio"}
 ,
+  {"name":"artcraft-launcher","desc":"Launcher for Minecraft Java Edition","path":"extra/artcraft-launcher"}
+,
   {"name":"azahar","desc":"An open-source 3DS emulator project based on Citra.","path":"extra/azahar"}
 ,
   {"name":"azaharplus","desc":"A fork of the Azahar 3DS emulator with extra features","path":"extra/azaharplus"}
